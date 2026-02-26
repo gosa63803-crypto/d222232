@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geometry Dash — Browser Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <h1>Geometry Dash Clone</h1>
+    <p class="hint">Прыжок: <kbd>Пробел</kbd> / <kbd>↑</kbd> / клик мышью</p>
+    <canvas id="game" width="960" height="360" aria-label="Geometry Dash clone"></canvas>
+    <section class="hud">
+      <p>Счёт: <span id="score">0</span></p>
+      <p>Лучший: <span id="best">0</span></p>
+      <button id="restart" hidden>Рестарт</button>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
